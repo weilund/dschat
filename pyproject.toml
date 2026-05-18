@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "dschat"
+version = "0.1.0"
+description = "DeepSeek Flash/Pro 模型切换 CLI — 双档位智能切换"
+readme = "README_zh.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["deepseek", "cli", "chat", "ai"]
+authors = [
+    {name = "weilund"},
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "openai>=1.0",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+dschat = "dschat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dschat*"]
