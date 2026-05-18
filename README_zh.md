@@ -2,7 +2,7 @@
 
 **DeepSeek Flash/Pro 模型切换 CLI**
 
-灵感来自 Reasonix 的 Flash/Pro 双档位模式。日常用 `deepseek-v4-flash`，复杂问题 `/pro` 单回合切到 `deepseek-v4-pro`，下回合自动回退。
+灵感来自 Reasonix 的 Flash/Pro 双档位模式。日常用 `deepseek-v4-flash[1m]`，复杂问题 `/pro` 单回合切到 `deepseek-v4-pro[1m]`，下回合自动回退。
 
 ## 安装
 

@@ -10,8 +10,8 @@ model: deepseek-v4-flash[1m]
 
 作为 dschat skill 加载后，Claude 将使用 DeepSeek 的 Flash/Pro 双档位模式工作：
 
-1. **默认使用 `deepseek-v4-flash`** — 快速响应日常问题
-2. **遇到复杂问题调用 `/pro`** — 单回合切换到 `deepseek-v4-pro`
+1. **默认使用 `deepseek-v4-flash[1m]`** — 快速响应日常问题
+2. **遇到复杂问题调用 `/pro`** — 单回合切换到 `deepseek-v4-pro[1m]`
 3. **`/pro` 后自动回退** — 升档仅生效一回合，之后回到 flash
 4. **`auto` 预设** — 检测到 `<<<NEEDS_PRO>>>` 标记时自动升级
 

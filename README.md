@@ -2,7 +2,7 @@
 
 **DeepSeek Flash/Pro Model Switching CLI**
 
-Inspired by Reasonix's dual-gear Flash/Pro mode. Defaults to `deepseek-v4-flash` for daily use, `/pro` escalates to `deepseek-v4-pro` for a single turn, then auto-falls back.
+Inspired by Reasonix's dual-gear Flash/Pro mode. Defaults to `deepseek-v4-flash[1m]` for daily use, `/pro` escalates to `deepseek-v4-pro[1m]` for a single turn, then auto-falls back.
 
 ## Installation
 
